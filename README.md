@@ -42,17 +42,12 @@ I am an **Offensive Security Researcher** dedicated to discovering, analyzing, a
 ### 💻 Languages & Development Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react,c,cpp,cs,py,bash&theme=dark" alt="Languages & Development Stack" />
+  </a>
+</p>
+<p align="left">
   <img src="https://img.shields.io/badge/Assembly-6E4C79?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
 ---
@@ -61,8 +56,9 @@ I am an **Offensive Security Researcher** dedicated to discovering, analyzing, a
 
 #### Operating Systems
 <p align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Operating Systems" />
+  </a>
 </p>
 
 #### Web, Network & Binary Research Tools
@@ -88,12 +84,9 @@ I am an **Offensive Security Researcher** dedicated to discovering, analyzing, a
 
 ---
 
-### 📊 GitHub Telemetry
+### 📊 Contribution Block Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/muhammad-ayan-cyber/muhammad-ayan-cyber/main/generated/overview.svg" width="49%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/muhammad-ayan-cyber/muhammad-ayan-cyber/main/generated/languages.svg" width="49%" alt="Top Languages" />
-</p>
+GitHub automatically renders your live contribution block bar right below this README on your profile (`https://github.com/muhammad-ayan-cyber`), showing your daily commit blocks and research activity.
 
 <!-- Animated Capsule Footer -->
 <p align="center">
